@@ -80,6 +80,10 @@ Five VLANs were created on the Cisco 2960 switch:
 
 The connection between the switch and router was configured as an 802.1Q trunk. Router subinterfaces were configured for each VLAN to enable inter-VLAN routing. With this, devices in different VLANs are able to communicate through the router, where traffic can be controlled using ACLs.
 
+<img width="1920" height="1080" alt="VLANS" src="https://github.com/user-attachments/assets/6c0227b3-6aa6-40d7-a152-fba332d27499" />
+
+
+
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ee5380e9-245c-4488-996e-887ead66a390" />
 
 
