@@ -34,7 +34,7 @@ The key objectives were to:
 - DHCP Snooping
 - ARP table inspection
 
-##  (Network Topology
+##  (Network Topology)
 
 The network consists of a router, a managed switch, departmental computers(Sales and Finance PC), an IT Admin computer, a File Server, a printer, a wireless router and a guest laptop.
 
