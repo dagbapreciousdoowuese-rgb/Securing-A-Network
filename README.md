@@ -6,7 +6,7 @@
 
 This project involved designing, configuring and securing a simulated enterprise network using Cisco Packet Tracer. The goal was to improve network security through VLAN segmentation, inter-VLAN routing, Access Control Lists (ACLs), internal DNS configuration, secure remote administration and switch security measures. The project also involved testing network access restrictions and examining how traffic is handled within the simulated environment.
 
-## 2. Project Objectives
+## Project Objectives
 
 The key objectives were to:
 
