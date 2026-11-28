@@ -268,13 +268,6 @@ A Simple PDU was sent from the Finance PC to the File Server. The Finance networ
 
 <img width="1920" height="1080" alt="Simulation-Mode-Finance-to-Fileserver-Allowed" src="https://github.com/user-attachments/assets/37e182da-543a-4519-95e6-a7d05615d2b6" />
 
-
-
-Below is the Cisco Packet Tracer project file:
-
-
-
-
 ## Challenges and Lessons Learned
 
 During the project, I worked through several configuration and troubleshooting challenges, including:
@@ -289,15 +282,6 @@ During the project, I worked through several configuration and troubleshooting c
 - Using Simulation Mode to observe how access-control rules affect network traffic.
 
 The project gave practical experience in network configuration, access control, device hardening and troubleshooting.
-
-## Project Files and Evidence
-
-This repository contains:
-
-- The Cisco Packet Tracer project file (`.pkt`).
-- Screenshots documenting the network topology and major configurations.
-- Evidence of ACL testing and Simulation Mode results.
-- Evidence of router and switch security configurations.
 
 ## Conclusion
 
