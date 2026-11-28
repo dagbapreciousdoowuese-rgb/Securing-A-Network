@@ -90,10 +90,6 @@ The connection between the switch and router was configured as an 802.1Q trunk. 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/475eff78-d642-4174-86cb-800799a98a64" />
 
 
-
-
-_Add screenshots showing VLANs, the trunk connection and router subinterfaces._
-
 ## Guest Network and DHCP
 
 A WRT300N wireless router was configured for the guest network. The wireless network was assigned the SSID:
@@ -114,7 +110,10 @@ The Guest Laptop was manually configured with:
 
 **Note:** The Guest Laptop was manually assigned its IP address during troubleshooting. So, the final configuration does not show a verified DHCP lease for that device.
 
-_Add a screenshot of the guest wireless and IP configuration._
+
+
+<img width="1920" height="1080" alt="Wireless Router Configuration" src="https://github.com/user-attachments/assets/77127bdc-c21d-4568-9fa7-84dafcdc11e2" />
+
 
 ## DNS Configuration
 
@@ -124,7 +123,12 @@ The File Server was configured to provide internal DNS resolution. An internal D
 
 The hostname was tested from the Finance network and successfully resolved to the File Server's IP address.
 
-_Add screenshots showing the DNS record and successful name-resolution test._
+
+<img width="1677" height="887" alt="DNS Record" src="https://github.com/user-attachments/assets/1c1fd098-2a33-459e-985e-08d22d7fb30c" />
+
+
+<img width="1677" height="887" alt="DNS Record" src="https://github.com/user-attachments/assets/c21c9b44-ef60-4a09-a1f5-54575b24d560" />
+
 
 ## Access Control Lists (ACLs)
 
@@ -151,7 +155,12 @@ An extended ACL named `FILESERVER_ACCESS` was configured on the router and appli
 
 The ACL processes rules from top to bottom. The first matching rule determines whether traffic is permitted or denied. The final `permit ip any any` rule allows other IP traffic that does not match the preceding rules. So, the ACL specifically controls access to the File Server instead of just blocking all other IP communication.
 
-_Add a screenshot showing the ACL rules and match counters._
+
+
+<img width="750" height="267" alt="ACL-Rules" src="https://github.com/user-attachments/assets/e1aa5cb2-266a-4791-b831-f34ae895b109" />
+
+
+<img width="1651" height="302" alt="Guest-ACL-Match-Counter" src="https://github.com/user-attachments/assets/ac8ae510-0beb-420d-a883-2ca16ce37fb0" />
 
 ## Router Hardening
 
@@ -167,7 +176,12 @@ The router was hardened to restrict remote administrative access. The following 
 
 SSH access was successfully tested from the IT Admin PC. A Telnet connection attempt was also made. The connection was closed by the router, consistent with the SSH-only VTY configuration.
 
-_Add screenshots showing SSH configuration, successful remote login and the Telnet test._
+<img width="860" height="37" alt="SSH-Version-2-Enabled" src="https://github.com/user-attachments/assets/bfcd6e1f-8017-4410-a260-6df54c649913" />
+
+<img width="1677" height="887" alt="SSH-Remote-Login-Successful" src="https://github.com/user-attachments/assets/2f23e841-291f-4590-92fb-e61db77d9f8a" />
+
+<img width="1166" height="537" alt="Telnet-Access-Rejected" src="https://github.com/user-attachments/assets/26f802fe-e138-4a9e-ac00-54cafec768a8" />
+
 
 ## Switch Security
 
@@ -197,7 +211,10 @@ The maximum secure MAC address count was set to one per port, with the default v
 
 DHCP Snooping was enabled globally for VLAN 30 (Guest).The switch port connected to the wireless router's LAN interface, FastEthernet0/7, was configured as trusted because the wireless router gives DHCP service for the guest network. The DHCP Snooping binding table showed no bindings at the time of verification because the Guest Laptop was manually configured with a static IP address.
 
-_Add screenshots showing disabled ports, Port Security and DHCP Snooping._
+<img width="1677" height="887" alt="Unused-Switch-Ports-Disabled" src="https://github.com/user-attachments/assets/31f10d66-048c-47a4-8066-0c14cb6126c4" />
+
+<img width="1677" height="887" alt="DHCP-Snooping-Configuration" src="https://github.com/user-attachments/assets/fb7c3ad6-91fd-45e2-a9a7-e7ffcb344c1b" />
+
 
 ## ARP Table Inspection and Testing Limitation
 
@@ -221,7 +238,8 @@ After pinging the default gateway again, the ARP entry was learned and displayed
 
 The ARP work should then be treated as ARP table inspection, not proof of ARP spoofing prevention.
 
-_Add the screenshot showing the ARP entry after it was learned again._
+
+<img width="1616" height="476" alt="ARP-Spoofing-Resolution" src="https://github.com/user-attachments/assets/b3ee42f1-9558-4c28-81a9-c642f60107b4" />
 
 ## Simulation Mode: Traffic Filtering Tests
 
@@ -244,7 +262,18 @@ A Simple PDU was sent from the Finance PC to the File Server. The Finance networ
 
 **Testing scope:** The Simulation Mode screenshots document the Sales and Finance tests. Although the ACL also contains rules for IT Admin and Guest, equivalent Simulation Mode packet walkthroughs were not captured for those two networks.
 
-_Add the two Simulation Mode screenshots here._
+
+<img width="1920" height="1080" alt="Simulation-Mode-Sales-to-Fileserver-Blocked" src="https://github.com/user-attachments/assets/055c8cca-04eb-418a-b6c6-96b4233da572" />
+
+
+<img width="1920" height="1080" alt="Simulation-Mode-Finance-to-Fileserver-Allowed" src="https://github.com/user-attachments/assets/37e182da-543a-4519-95e6-a7d05615d2b6" />
+
+
+
+Below is the Cisco Packet Tracer project file:
+
+
+
 
 ## Challenges and Lessons Learned
 
