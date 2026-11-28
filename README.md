@@ -44,6 +44,10 @@ Five VLANs were configured to separate departments and devices according to thei
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/25d3d5e7-ed6b-4881-8d5b-4d56ce507713" />
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a4a07534-0ea7-494c-97b2-640e6d84441c" />
+
+
+
 
 ## VLAN and IP Addressing Plan
 
