@@ -10,8 +10,6 @@ This project involved designing, configuring and securing a simulated enterprise
 
 The key objectives were to:
 
-## 2. Project Objectives
-
 - Design and configure a segmented network using VLANs and subnetting.
 - Deploy DHCP and DNS to support dynamic addressing and name resolution.
 - Set up inter-VLAN routing to enable controlled department communication.
@@ -44,8 +42,7 @@ Five VLANs were configured to separate departments and devices according to thei
 
 **Network topology:**
 
-_Add your network topology screenshot here._
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/25d3d5e7-ed6b-4881-8d5b-4d56ce507713" />
 
 
 ## VLAN and IP Addressing Plan
